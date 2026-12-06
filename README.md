@@ -1,5 +1,10 @@
 # The Postmortem Roadmap
 
+[![make.fun](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+![rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/mola000011/roast-ai-agents-20261207/rank.svg)
+![reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/mola000011/roast-ai-agents-20261207/reward.svg)
+
+
 A one-line roast of overhyped AI agents, written for the make.fun bounty
 "Best One-Line Roast of AI Agents Wins".
 
